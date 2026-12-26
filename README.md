@@ -2,7 +2,7 @@
 
 ### 💻 Young Developer | C Programmer | Creator of ByteC
 
-> I'm 11 years old, and I'm already building my own programming language.
+> I'm 13 years old, and I'm already building my own programming language.
 
 I don't just want to use software — I want to understand how it works, create my own tools, and explore what's happening behind the scenes.
 
