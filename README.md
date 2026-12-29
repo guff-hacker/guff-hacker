@@ -27,7 +27,8 @@ I'm developing ByteC from the ground up, working on its syntax, instructions, ex
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
+## Languages thats I want to learn!
+### C++ Rust Go e.t.c
 ## 🧠 What I Love Exploring
 
 - Programming language design
